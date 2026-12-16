@@ -39,7 +39,7 @@
   }
   .card:hover, .card:focus-visible { transform: translateY(-3px); border-color: #e8a33d; outline: none; }
   .art { height: clamp(84px, 16vh, 132px); border-radius: 10px; overflow: hidden; }
-  .art svg { width: 100%; height: 100%; display: block; }
+  .art img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center; }
   .card h2 { font-size: clamp(19px, 2.4vw, 24px); }
   .card p { color: #aab4c8; font-size: 14px; line-height: 1.55; flex: 1; }
   .play {
@@ -61,35 +61,14 @@
 </header>
 <main>
   <a class="card" href="TurboKart8.html">
-    <div class="art" aria-hidden="true">
-      <svg viewBox="0 0 400 140" preserveAspectRatio="xMidYMid slice">
-        <rect width="400" height="140" fill="#16224a"/>
-        <circle cx="330" cy="34" r="20" fill="#e8a33d"/>
-        <path d="M0 140 L150 66 L250 66 L400 140 Z" fill="#2b2f3a"/>
-        <path d="M196 140 L198 66 L202 66 L204 140 Z" fill="#f5efe0"/>
-        <path d="M0 140 L150 66 L162 66 L40 140 Z" fill="#c63b3b"/>
-        <path d="M400 140 L250 66 L238 66 L360 140 Z" fill="#c63b3b"/>
-        <g><rect x="176" y="96" width="48" height="18" rx="6" fill="#3f7a3a"/><rect x="188" y="84" width="24" height="14" rx="5" fill="#57a34f"/><circle cx="186" cy="116" r="8" fill="#14161c"/><circle cx="214" cy="116" r="8" fill="#14161c"/></g>
-      </svg>
-    </div>
+    <div class="art"><img src="docs/screenshots/turbokart.png" alt="Turbo Kart 8 gameplay screenshot" width="1280" height="800" loading="lazy"></div>
     <h2>Turbo Kart 8: Overdrive Deluxe</h2>
     <p>Arcade kart racing against 7 rivals. Drift for mini-turbos, throw items, and race Grand Prix, VS, Battle and Time Trials across 3 circuits. Optional peer-to-peer online lobby.</p>
     <span class="play">Play</span>
     <span class="meta">Keyboard, mouse or touch. Solo play is fully offline.</span>
   </a>
   <a class="card" href="ComfyCraft.html">
-    <div class="art" aria-hidden="true">
-      <svg viewBox="0 0 400 140" preserveAspectRatio="xMidYMid slice">
-        <rect width="400" height="140" fill="#8ec9e8"/>
-        <rect y="96" width="400" height="44" fill="#6b4a2b"/>
-        <rect y="84" width="400" height="14" fill="#4e9a3d"/>
-        <g><rect x="70" y="44" width="14" height="42" fill="#6b4a2b"/><rect x="48" y="14" width="58" height="40" fill="#3f7a3a"/></g>
-        <g><rect x="286" y="56" width="30" height="30" fill="#8a8f98"/><rect x="286" y="56" width="30" height="8" fill="#a7adb8"/></g>
-        <g><rect x="330" y="70" width="22" height="22" fill="#c9a86a"/><rect x="330" y="70" width="22" height="6" fill="#e0c48c"/></g>
-        <rect x="180" y="30" width="34" height="12" fill="#ffffff" opacity=".85"/>
-        <rect x="196" y="22" width="26" height="10" fill="#ffffff" opacity=".85"/>
-      </svg>
-    </div>
+    <div class="art"><img src="docs/screenshots/comfycraft.png" alt="ComfyCraft voxel world screenshot" width="1280" height="800" loading="lazy"></div>
     <h2>ComfyCraft</h2>
     <p>A voxel sandbox in the browser. Mine blocks, craft tools, build whatever you like, and keep your worlds saved on your own device. Survival and creative modes.</p>
     <span class="play">Play</span>
