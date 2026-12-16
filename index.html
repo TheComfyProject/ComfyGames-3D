@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ComfyGames-3D</title>
+<meta name="description" content="Two 3D games in single HTML files: Turbo Kart 8 arcade racing and ComfyCraft voxel sandbox. No install, works offline.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E3A7A'/%3E%3Cpath d='M44 20a14 14 0 1 0 0 24' fill='none' stroke='%23F5EFE0' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='47' cy='32' r='4' fill='%23E8A33D'/%3E%3C/svg%3E">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #10131c;
+    color: #f5efe0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: clamp(14px, 3vh, 30px);
+    padding: 20px;
+    overflow: hidden;
+  }
+  header { text-align: center; }
+  .brand { display: flex; align-items: center; justify-content: center; gap: 12px; }
+  .brand svg { width: 40px; height: 40px; }
+  h1 { font-size: clamp(28px, 5vw, 46px); letter-spacing: .02em; }
+  h1 .dim { color: #8fa3cc; }
+  .tagline { margin-top: 6px; color: #aab4c8; font-size: clamp(13px, 1.6vw, 16px); }
+  main {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(14px, 2.5vw, 28px);
+    width: min(880px, 100%);
+  }
+  @media (max-width: 640px) { main { grid-template-columns: 1fr; } }
+  .card {
+    display: flex; flex-direction: column; gap: 10px;
+    background: #1a1f2e; border: 1px solid #2c3550; border-radius: 16px;
+    padding: clamp(16px, 2.5vh, 26px);
+    text-decoration: none; color: inherit;
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  .card:hover, .card:focus-visible { transform: translateY(-3px); border-color: #e8a33d; outline: none; }
+  .art { height: clamp(84px, 16vh, 132px); border-radius: 10px; overflow: hidden; }
+  .art svg { width: 100%; height: 100%; display: block; }
+  .card h2 { font-size: clamp(19px, 2.4vw, 24px); }
+  .card p { color: #aab4c8; font-size: 14px; line-height: 1.55; flex: 1; }
+  .play {
+    align-self: flex-start; background: #e8a33d; color: #1a1408; font-weight: 700;
+    padding: 9px 20px; border-radius: 999px; font-size: 14px;
+  }
+  .meta { font-size: 12px; color: #77839e; }
+  footer { color: #77839e; font-size: 12.5px; text-align: center; }
+  footer a { color: #aab4c8; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E3A7A"/><path d="M44 20a14 14 0 1 0 0 24" fill="none" stroke="#F5EFE0" stroke-width="7" stroke-linecap="round"/><circle cx="47" cy="32" r="4" fill="#E8A33D"/></svg>
+    <h1>ComfyGames<span class="dim">-3D</span></h1>
+  </div>
+  <p class="tagline">Two 3D games, one HTML file each. No install, no account, works offline.</p>
+</header>
+<main>
+  <a class="card" href="TurboKart8.html">
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 400 140" preserveAspectRatio="xMidYMid slice">
+        <rect width="400" height="140" fill="#16224a"/>
+        <circle cx="330" cy="34" r="20" fill="#e8a33d"/>
+        <path d="M0 140 L150 66 L250 66 L400 140 Z" fill="#2b2f3a"/>
+        <path d="M196 140 L198 66 L202 66 L204 140 Z" fill="#f5efe0"/>
+        <path d="M0 140 L150 66 L162 66 L40 140 Z" fill="#c63b3b"/>
+        <path d="M400 140 L250 66 L238 66 L360 140 Z" fill="#c63b3b"/>
+        <g><rect x="176" y="96" width="48" height="18" rx="6" fill="#3f7a3a"/><rect x="188" y="84" width="24" height="14" rx="5" fill="#57a34f"/><circle cx="186" cy="116" r="8" fill="#14161c"/><circle cx="214" cy="116" r="8" fill="#14161c"/></g>
+      </svg>
+    </div>
+    <h2>Turbo Kart 8: Overdrive Deluxe</h2>
+    <p>Arcade kart racing against 7 rivals. Drift for mini-turbos, throw items, and race Grand Prix, VS, Battle and Time Trials across 3 circuits. Optional peer-to-peer online lobby.</p>
+    <span class="play">Play</span>
+    <span class="meta">Keyboard, mouse or touch. Solo play is fully offline.</span>
+  </a>
+  <a class="card" href="ComfyCraft.html">
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 400 140" preserveAspectRatio="xMidYMid slice">
+        <rect width="400" height="140" fill="#8ec9e8"/>
+        <rect y="96" width="400" height="44" fill="#6b4a2b"/>
+        <rect y="84" width="400" height="14" fill="#4e9a3d"/>
+        <g><rect x="70" y="44" width="14" height="42" fill="#6b4a2b"/><rect x="48" y="14" width="58" height="40" fill="#3f7a3a"/></g>
+        <g><rect x="286" y="56" width="30" height="30" fill="#8a8f98"/><rect x="286" y="56" width="30" height="8" fill="#a7adb8"/></g>
+        <g><rect x="330" y="70" width="22" height="22" fill="#c9a86a"/><rect x="330" y="70" width="22" height="6" fill="#e0c48c"/></g>
+        <rect x="180" y="30" width="34" height="12" fill="#ffffff" opacity=".85"/>
+        <rect x="196" y="22" width="26" height="10" fill="#ffffff" opacity=".85"/>
+      </svg>
+    </div>
+    <h2>ComfyCraft</h2>
+    <p>A voxel sandbox in the browser. Mine blocks, craft tools, build whatever you like, and keep your worlds saved on your own device. Survival and creative modes.</p>
+    <span class="play">Play</span>
+    <span class="meta">Mouse and keyboard, or touch controls. Fully offline.</span>
+  </a>
+</main>
+<footer>Part of <a href="https://github.com/TheComfyProject">TheComfyProject</a> - One file. Anywhere.</footer>
+</body>
+</html>
