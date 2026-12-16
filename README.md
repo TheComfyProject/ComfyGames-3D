@@ -2,6 +2,8 @@
 
 # ComfyGames-3D
 
+**English** · [日本語](README.ja.md)
+
 **Two 3D games, one HTML file each.**
 
 Turbo Kart 8 arcade racing and the ComfyCraft voxel sandbox,
@@ -12,13 +14,15 @@ offline from a single file.
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Live Demo](https://img.shields.io/badge/demo-GitHub%20Pages-orange)](https://thecomfyproject.github.io/ComfyGames-3D/)
 
-### **[PLAY ONLINE](https://thecomfyproject.github.io/ComfyGames-3D/)**
+### [PLAY ONLINE](https://thecomfyproject.github.io/ComfyGames-3D/) &nbsp;·&nbsp; [DOWNLOAD THE RELEASE](https://github.com/TheComfyProject/ComfyGames-3D/releases/latest)
 
 </div>
 
 ## The Games
 
 ### Turbo Kart 8: Overdrive Deluxe
+
+![Turbo Kart 8](docs/screenshots/turbokart.png)
 
 A 3D arcade kart racer. Race 8 karts across 3 circuits
 (Sunshine Circuit, Starlight Rainbow Road, Magma Fortress),
@@ -27,6 +31,8 @@ in the garage. Modes: Grand Prix, VS Race, Battle Mode,
 Time Trials with ghost attack, and a peer-to-peer online lobby.
 
 ### ComfyCraft
+
+![ComfyCraft](docs/screenshots/comfycraft.png)
 
 A voxel sandbox in the browser. Generate a world from a seed,
 mine blocks, craft tools and armor, eat to keep your hunger up,
@@ -43,11 +49,14 @@ and pick a game.
 
 ### Option 2: Download and run locally
 
-Download this repository (or just `TurboKart8.html` /
-`ComfyCraft.html`) and open the file in a modern browser.
-Everything is embedded - Three.js, the CSS, the fonts - so
-there are no CDN requests and no build step. Solo play works
-completely offline, including from a local file.
+Download `TurboKart8.html` and/or `ComfyCraft.html` from the
+[latest release](https://github.com/TheComfyProject/ComfyGames-3D/releases/latest)
+and open the file in a modern browser. Everything each game
+needs is embedded in its file - Three.js, the CSS, and the
+fonts where used - so there are no CDN requests and no build
+step. Solo play works completely offline, including from a
+local file; only the Turbo Kart 8 online lobby needs a network
+connection.
 
 ## Controls
 
@@ -94,16 +103,17 @@ connection. Everything else in this pack works offline.
 No accounts, no analytics, no tracking. ComfyCraft worlds and
 Turbo Kart 8 progress are stored locally in your browser.
 The only network traffic is the optional Turbo Kart 8 online
-lobby described above.
+lobby described above; as with any direct peer-to-peer
+connection, your IP address is visible to the other players
+in your room, so share Room IDs only with people you trust.
 
-## Version History
-
-### v1.0
+## What is new in v1.0
 
 First release of the ComfyGames-3D pack: Turbo Kart 8: Overdrive
 Deluxe and ComfyCraft in one repository with a launcher page.
 Both games are single self-contained HTML files with no external
-requests on load.
+requests on load; the only network use is the optional Turbo Kart 8
+online lobby.
 
 ## License
 
