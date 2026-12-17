@@ -14,11 +14,11 @@ offline from a single file.
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Live Demo](https://img.shields.io/badge/demo-GitHub%20Pages-orange)](https://thecomfyproject.github.io/ComfyGames-3D/)
 
-### [PLAY ONLINE](https://thecomfyproject.github.io/ComfyGames-3D/) &nbsp;·&nbsp; [DOWNLOAD THE RELEASE](https://github.com/TheComfyProject/ComfyGames-3D/releases/latest)
+### [TRY IT ONLINE](https://thecomfyproject.github.io/ComfyGames-3D/) &nbsp;·&nbsp; [DOWNLOAD THE RELEASE](https://github.com/TheComfyProject/ComfyGames-3D/releases/latest)
 
 </div>
 
-## The Games
+## The games
 
 ### Turbo Kart 8: Overdrive Deluxe
 
@@ -40,6 +40,14 @@ and build whatever you like. Survival and creative modes
 (double-tap Space to fly in creative). Worlds are saved in your
 browser's IndexedDB on your own device.
 
+## What is new in v1.0
+
+First release of the ComfyGames-3D pack: Turbo Kart 8: Overdrive
+Deluxe and ComfyCraft in one repository with a launcher page.
+Both games are single self-contained HTML files with no external
+requests on load; the only network use is the optional Turbo Kart 8
+online lobby.
+
 ## Getting Started
 
 ### Option 1: Play online
@@ -52,8 +60,8 @@ and pick a game.
 Download `TurboKart8.html` and/or `ComfyCraft.html` from the
 [latest release](https://github.com/TheComfyProject/ComfyGames-3D/releases/latest)
 and open the file in a modern browser. Everything each game
-needs is embedded in its file - Three.js, the CSS, and the
-fonts where used - so there are no CDN requests and no build
+needs is embedded in its file (Three.js, the CSS, and the
+fonts where used), so there are no CDN requests and no build
 step. Solo play works completely offline, including from a
 local file; only the Turbo Kart 8 online lobby needs a network
 connection.
@@ -90,7 +98,7 @@ Touch controls are available on touch devices.
 
 Touch controls (D-pad, MINE, USE, JUMP) appear on touch devices.
 
-## Online Multiplayer (Turbo Kart 8)
+## How online play works
 
 Online play uses a PeerJS / WebRTC peer-to-peer lobby: one player
 hosts a room and shares the Room ID, and friends join with that ID.
@@ -107,16 +115,13 @@ lobby described above; as with any direct peer-to-peer
 connection, your IP address is visible to the other players
 in your room, so share Room IDs only with people you trust.
 
-## What is new in v1.0
+## Known Limitations
 
-First release of the ComfyGames-3D pack: Turbo Kart 8: Overdrive
-Deluxe and ComfyCraft in one repository with a launcher page.
-Both games are single self-contained HTML files with no external
-requests on load; the only network use is the optional Turbo Kart 8
-online lobby.
+- The Turbo Kart 8 title screen still shows v1.0-beta
+- Two-device online play has not been verified on real hardware yet
+- Saved data lives in the browser. Clearing site data deletes ComfyCraft worlds and Turbo Kart 8 progress
 
 ## License
 
-[MIT](LICENSE) - Copyright (c) 2026 TheComfyProject.
-Embedded libraries keep their own licenses: Three.js and PeerJS
-are MIT-licensed.
+MIT. See [LICENSE](LICENSE). Embedded libraries keep their own
+licenses: Three.js and PeerJS are MIT-licensed.
