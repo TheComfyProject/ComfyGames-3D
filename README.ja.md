@@ -14,11 +14,11 @@ ComfyCraftをまとめたパックです。アカウント不要、インスト�
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Live Demo](https://img.shields.io/badge/demo-GitHub%20Pages-orange)](https://thecomfyproject.github.io/ComfyGames-3D/)
 
-### [オンラインで遊ぶ](https://thecomfyproject.github.io/ComfyGames-3D/) &nbsp;·&nbsp; [リリースをダウンロード](https://github.com/TheComfyProject/ComfyGames-3D/releases/latest)
+### [オンラインで試す](https://thecomfyproject.github.io/ComfyGames-3D/) &nbsp;·&nbsp; [リリースをダウンロード](https://github.com/TheComfyProject/ComfyGames-3D/releases/latest)
 
 </div>
 
-## ゲーム紹介
+## ゲーム一覧
 
 ### Turbo Kart 8: Overdrive Deluxe
 
@@ -39,6 +39,14 @@ ComfyCraftをまとめたパックです。アカウント不要、インスト�
 好きなものを建てられます。サバイバルとクリエイティブの2モード
 （クリエイティブではSpaceをダブルタップで飛行）。ワールドは
 あなたのデバイスのブラウザのIndexedDBに保存されます。
+
+## v1.0の更新内容
+
+ComfyGames-3Dパックの初回リリースです。Turbo Kart 8: Overdrive
+DeluxeとComfyCraftを、ランチャーページ付きで1つのリポジトリに
+まとめました。どちらも自己完結した単一HTMLファイルで、
+読み込み時の外部リクエストはありません。ネットワークを使うのは
+任意のTurbo Kart 8オンラインロビーだけです。
 
 ## 始め方
 
@@ -88,7 +96,7 @@ ComfyCraftをまとめたパックです。アカウント不要、インスト�
 
 タッチデバイスではタッチ操作（D-pad、MINE、USE、JUMP）が表示されます。
 
-## オンラインマルチプレイ（Turbo Kart 8）
+## オンライン対戦の仕組み
 
 オンライン対戦はPeerJS / WebRTCのP2Pロビーです。1人が部屋を作って
 Room IDを共有し、友達がそのIDで参加します。ゲームサーバーはなく、
@@ -104,16 +112,13 @@ Turbo Kart 8の進行状況はブラウザ内にローカル保存されます�
 直接のP2P接続ではどれも同じですが、IPアドレスは部屋の他のプレイヤーに
 見えるので、Room IDは信頼できる人にだけ共有してください。
 
-## v1.0の更新内容
+## 既知の制限
 
-ComfyGames-3Dパックの初回リリースです。Turbo Kart 8: Overdrive
-DeluxeとComfyCraftを、ランチャーページ付きで1つのリポジトリに
-まとめました。どちらも自己完結した単一HTMLファイルで、
-読み込み時の外部リクエストはありません。ネットワークを使うのは
-任意のTurbo Kart 8オンラインロビーだけです。
+- Turbo Kart 8のタイトル画面にはまだv1.0-betaと表示されます
+- 実機2台でのオンライン対戦はまだ検証できていません
+- セーブデータはブラウザ内に保存されます。サイトデータを消すとComfyCraftのワールドとTurbo Kart 8の進行状況も消えます
 
 ## ライセンス
 
-[MIT](LICENSE) - Copyright (c) 2026 TheComfyProject。
-埋め込みライブラリはそれぞれのライセンスを保持します。
-Three.jsとPeerJSはMITライセンスです。
+MIT。[LICENSE](LICENSE)を参照してください。埋め込みライブラリは
+それぞれのライセンスを保持します。Three.jsとPeerJSはMITライセンスです。
